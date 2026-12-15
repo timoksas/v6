@@ -1,0 +1,24 @@
+{
+  "speaker": "Формик",
+  "preset": "neon",
+  "portrait": { "file": "formik.png" },
+  "layout": { "choices": "top_left", "portrait": "right", "textSpeed": 40 },
+  "typeSound": "minecraft:block.note_block.hat",
+  "start": "start",
+  "nodes": {
+    "start": {
+      "text": "Перенести вас на второй этап?",
+      "choices": [
+        { "text": "Остаться", "goto": "stay" },
+        { "text": "Уйти", "goto": "leave" }
+      ]
+    },
+    "stay": {
+      "text": "Хорошо. Я подожду, пока вы будете готовы.",
+      "choices": [ { "text": "Вернуться", "goto": "start" } ]
+    },
+    "leave": {
+      "text": "Удачного пути, {player}! Второй этап уже ждёт вас."
+    }
+  }
+}

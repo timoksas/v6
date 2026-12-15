@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "dialoguemenu",
+	"version": "${version}",
+	"name": "Dialogue Menu",
+	"description": "Настраиваемое меню диалогов для персонажей и NPC: неоновые рамки, портреты, варианты ответа, команды. Всё настраивается JSON-файлами.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/dialoguemenu/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.dialoguemenu.DialogueMenuMod"],
+		"client": ["com.dialoguemenu.client.DialogueMenuClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

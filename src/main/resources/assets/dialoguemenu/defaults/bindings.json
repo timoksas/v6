@@ -1,0 +1,4 @@
+[
+  { "dialogue": "formik", "name": "Формик" },
+  { "dialogue": "guide", "entityType": "minecraft:villager", "name": "Гид" }
+]
